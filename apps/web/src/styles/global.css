@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #050805;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255, 212, 71, 0.12), transparent 30%),
+    radial-gradient(circle at 80% 30%, rgba(77, 255, 136, 0.12), transparent 28%),
+    linear-gradient(135deg, #030403 0%, #07110d 55%, #020302 100%);
+  color: #f5f7f2;
+  font-family: Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+.matrix-grid {
+  background-image:
+    linear-gradient(rgba(77,255,136,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(77,255,136,.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.glass-panel {
+  border: 1px solid rgba(255,255,255,0.12);
+  background: linear-gradient(180deg, rgba(12,18,16,.86), rgba(5,9,7,.78));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 12px 40px rgba(0,0,0,.38);
+  backdrop-filter: blur(16px);
+}
+
+.gold-text {
+  color: #FFD447;
+  text-shadow: 0 0 18px rgba(255, 212, 71, .25);
+}
+
+.neon-text {
+  color: #4dff88;
+  text-shadow: 0 0 18px rgba(77, 255, 136, .35);
+}
